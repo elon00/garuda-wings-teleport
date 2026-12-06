@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms garuda_wings_teleport_reentrancy_blocked
+#print axioms garuda_wings_teleport_underpaid_rejected
+#print axioms garuda_wings_teleport_zero_owner_rejected
+#print axioms garuda_wings_teleport_mint_preserves_cap
+#print axioms garuda_wings_teleport_mint_conserves_supply_diff
+end LeanVerify
